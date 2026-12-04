@@ -1,0 +1,15 @@
+# Variables de entorno y credenciales privadas
+.env
+.env.*
+!.env.example
+
+# Sesión criptográfica de WhatsApp
+auth_info_baileys/
+
+# Dependencias y compilación
+node_modules/
+dist/
+
+# Logs y sistema
+*.log
+.DS_Store
